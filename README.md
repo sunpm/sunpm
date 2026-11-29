@@ -45,47 +45,47 @@
 <summary>查看详细统计</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-442%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-446%20hrs%2021%20mins-blue?style=flat)
 
 📊 **本周消耗时间** 
 
 ```text
 💬 编程语言: 
-TypeScript               8 hrs 31 mins       ███████░░░░░░░░░░░░░░░░░░   29.49 % 
-Vue                      7 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   25.31 % 
-CSS                      2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-JSON                     2 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
-Markdown                 2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
+Vue                      8 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   29.67 % 
+TypeScript               7 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   27.17 % 
+Other                    2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
+JSON                     2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
+Markdown                 1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
 
 🔥 编辑器: 
-WebStorm                 28 hrs 55 mins      █████████████████████████   100.00 % 
+WebStorm                 29 hrs 18 mins      █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Mac                      28 hrs 55 mins      █████████████████████████   100.00 % 
+Mac                      29 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 hrs 39 mins (92.13%)
+⏱ AI Coding Time: 26 hrs 45 mins (91.28%)
 
-✍️ 4,789 lines written by AI, 479 lines written by hand (90.91% AI-written)
+✍️ 4,156 lines written by AI, 487 lines written by hand (89.51% AI-written)
 
-🔤 16,419,334 Input Tokens, 1,422,235 Output Tokens
+🔤 14,135,960 Input Tokens, 1,259,225 Output Tokens
 
-💵 $328.56 Estimated AI Cost This Week
+💵 $295.21 Estimated AI Cost This Week
 
-🧠 157 AI Sessions, 524 AI Prompts
+🧠 143 AI Sessions, 524 AI Prompts
 
-GPT                      5,446 lines         █████████████████████████   100.00 % 
+GPT                      4,900 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.91% of written lines came from AI
-📚 Verbose Prompter — average 3,127 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 83.91% of changed lines were hand-edited
+🤖 AI-Driven — 89.51% of written lines came from AI
+📚 Verbose Prompter — average 2,938 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 85.29% of changed lines were hand-edited
 ```
 
 
