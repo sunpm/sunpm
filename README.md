@@ -45,37 +45,37 @@
 <summary>查看详细统计</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-446%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-450%20hrs%207%20mins-blue?style=flat)
 
 📊 **本周消耗时间** 
 
 ```text
 💬 编程语言: 
-Vue                      8 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   29.67 % 
-TypeScript               7 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   27.17 % 
-Other                    2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
-JSON                     2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
-Markdown                 1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+Vue                      8 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   30.11 % 
+TypeScript               7 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   27.03 % 
+Other                    2 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
+JSON                     2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
+Markdown                 1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
 
 🔥 编辑器: 
-WebStorm                 29 hrs 18 mins      █████████████████████████   100.00 % 
+WebStorm                 28 hrs 52 mins      █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Mac                      29 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      28 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 hrs 45 mins (91.28%)
+⏱ AI Coding Time: 26 hrs 19 mins (91.15%)
 
 ✍️ 4,156 lines written by AI, 487 lines written by hand (89.51% AI-written)
 
-🔤 14,135,960 Input Tokens, 1,259,225 Output Tokens
+🔤 14,058,497 Input Tokens, 1,255,630 Output Tokens
 
-💵 $295.21 Estimated AI Cost This Week
+💵 $294.19 Estimated AI Cost This Week
 
-🧠 143 AI Sessions, 524 AI Prompts
+🧠 141 AI Sessions, 517 AI Prompts
 
 GPT                      4,900 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -83,7 +83,7 @@ Opus                     0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 89.51% of written lines came from AI
-📚 Verbose Prompter — average 2,938 characters per prompt
+📚 Verbose Prompter — average 2,936 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 85.29% of changed lines were hand-edited
 ```
