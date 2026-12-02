@@ -9,6 +9,7 @@
 - <img src="https://raw.githubusercontent.com/sunpm/codex-quota/main/src-tauri/icons/128x128.png" width="28" height="28" align="absmiddle" alt=""> **[Codex Quota](https://github.com/sunpm/codex-quota)** - Codex / Antigravity 桌面额度与用量分析工具，支持 macOS 和 Windows
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpm/yuewen/main/brand/logo-mark-dark.svg"><img src="https://raw.githubusercontent.com/sunpm/yuewen/main/brand/logo-mark-light.svg" width="24" height="24" hspace="2" vspace="2" align="absmiddle" alt=""></picture> **[阅纹](https://github.com/sunpm/yuewen)** - 微信读书阅读可视化，将阅读统计、书架和笔记整理成个人阅读档案
 - <img src="https://raw.githubusercontent.com/sunpm/anki-reader/main/public/icon.svg" width="24" height="24" hspace="2" vspace="2" align="absmiddle" alt=""> **[拾卡](https://github.com/sunpm/anki-reader)** - 在浏览器中导入、搜索和浏览 Anki 卡包，文件无需上传
+- <img src="https://raw.githubusercontent.com/sunpm/tinify-studio/main/icon.svg" width="24" height="24" hspace="2" vspace="2" align="absmiddle" alt=""> **[Tinify Studio](https://github.com/sunpm/tinify-studio)** - 批量压缩图片，按常用尺寸生成多个版本并打包下载
 
 ### 开发工具
 
