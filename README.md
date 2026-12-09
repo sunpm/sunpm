@@ -46,49 +46,48 @@
 <summary>查看详细统计</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-480%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-483%20hrs%2017%20mins-blue?style=flat)
 
 📊 **本周消耗时间** 
 
 ```text
 💬 编程语言: 
-Vue                      16 hrs 2 mins       ████████████░░░░░░░░░░░░░   49.53 % 
-TypeScript               5 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
-Markdown                 2 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
-Other                    2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
-Rust                     1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
+Vue                      14 hrs 11 mins      ████████████░░░░░░░░░░░░░   47.58 % 
+TypeScript               4 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
+Markdown                 2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+Rust                     2 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+Other                    1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
 
 🔥 编辑器: 
-WebStorm                 30 hrs 58 mins      ████████████████████████░   95.61 % 
-VS Code                  1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+WebStorm                 28 hrs 28 mins      ████████████████████████░   95.47 % 
+VS Code                  1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+Codex Vscode             5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 💻 操作系统: 
-Mac                      32 hrs 23 mins      █████████████████████████   100.00 % 
+Mac                      29 hrs 49 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 14 mins (87.18%)
+⏱ AI Coding Time: 26 hrs 7 mins (87.6%)
 
-✍️ 8,331 lines written by AI, 347 lines written by hand (96.0% AI-written)
+✍️ 5,732 lines written by AI, 213 lines written by hand (96.42% AI-written)
 
-🔤 13,411,748 Input Tokens, 1,946,721 Output Tokens
+🔤 11,424,821 Input Tokens, 1,522,644 Output Tokens
 
-💵 $461.74 Estimated AI Cost This Week
+💵 $368.16 Estimated AI Cost This Week
 
-🧠 277 AI Sessions, 620 AI Prompts
+🧠 227 AI Sessions, 545 AI Prompts
 
-GPT                      9,326 lines         █████████████████████████   100.00 % 
+GPT                      6,588 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.0% of written lines came from AI
-📚 Verbose Prompter — average 3,716 characters per prompt
+🤖 AI-Driven — 96.42% of written lines came from AI
+📚 Verbose Prompter — average 3,708 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 5.27% of changed lines were hand-edited
+🚀 High AI Trust — 5.23% of changed lines were hand-edited
 ```
 
 
