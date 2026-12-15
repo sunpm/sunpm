@@ -52,42 +52,42 @@
 
 ```text
 💬 编程语言: 
-Vue                      5 hrs 42 mins       ██████████░░░░░░░░░░░░░░░   38.73 % 
-TypeScript               3 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   22.03 % 
-Other                    1 hr 45 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
-JavaScript               58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
-Rust                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
+TypeScript               2 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
+Vue                      2 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   25.25 % 
+Other                    1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
+Rust                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
+Markdown                 44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
 
 🔥 编辑器: 
-WebStorm                 9 hrs 20 mins       ████████████████░░░░░░░░░   63.38 % 
-VS Code                  5 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   34.32 % 
-Codex Vscode             20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+VS Code                  5 hrs 3 mins        ████████████░░░░░░░░░░░░░   49.88 % 
+WebStorm                 4 hrs 44 mins       ████████████░░░░░░░░░░░░░   46.79 % 
+Codex Vscode             20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
 
 💻 操作系统: 
-Mac                      14 hrs 44 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 8 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 36 mins (85.49%)
+⏱ AI Coding Time: 9 hrs 52 mins (97.31%)
 
-✍️ 2,635 lines written by AI, 159 lines written by hand (94.31% AI-written)
+✍️ 1,673 lines written by AI, 5 lines written by hand (99.7% AI-written)
 
-🔤 6,182,111 Input Tokens, 1,054,870 Output Tokens
+🔤 5,306,234 Input Tokens, 944,439 Output Tokens
 
-💵 $271.64 Estimated AI Cost This Week
+💵 $245.98 Estimated AI Cost This Week
 
-🧠 87 AI Sessions, 226 AI Prompts
+🧠 74 AI Sessions, 176 AI Prompts
 
-GPT                      3,177 lines         █████████████████████████   100.00 % 
+GPT                      2,167 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.31% of written lines came from AI
-📚 Verbose Prompter — average 3,794 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 8.26% of changed lines were hand-edited
+🤖 AI-Driven — 99.7% of written lines came from AI
+📚 Verbose Prompter — average 4,125 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.46% of changed lines were hand-edited
 ```
 
 
