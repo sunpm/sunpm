@@ -52,40 +52,19 @@
 
 ```text
 💬 编程语言: 
-Other                    1 hr 18 mins        ███████████░░░░░░░░░░░░░░   45.52 % 
-TypeScript               32 mins             █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
-Vue                      23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-Markdown                 12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
-YAML                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
+本周没有记录到任何活动
 
 🔥 编辑器: 
-VS Code                  2 hrs 31 mins       ██████████████████████░░░   88.18 % 
-Codex Vscode             20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
+本周没有记录到任何活动
 
 💻 操作系统: 
-Mac                      2 hrs 51 mins       █████████████████████████   100.00 % 
+本周没有记录到任何活动
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 51 mins (99.97%)
-
-✍️ 495 lines written by AI, 2 lines written by hand (99.6% AI-written)
-
-🔤 2,495,580 Input Tokens, 369,989 Output Tokens
-
-💵 $121.98 Estimated AI Cost This Week
-
-🧠 30 AI Sessions, 62 AI Prompts
-
-GPT                      596 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.6% of written lines came from AI
-📚 Verbose Prompter — average 5,223 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.33% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
